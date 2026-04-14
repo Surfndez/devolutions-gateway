@@ -15,7 +15,7 @@ workspace = true
 jmux-proto = { path = "../jmux-proto" }
 
 # async
-tokio = { version = "1.45", features = ["net", "rt", "io-util", "macros", "time"] }
+tokio = { version = "1.50", features = ["net", "rt", "io-util", "macros", "time"] }
 tokio-util = { version = "0.7", features = ["codec"] }
 futures-util = { version = "0.3", features = ["sink"] }
 
@@ -26,11 +26,11 @@ anyhow = "1.0"
 tracing = "0.1"
 
 # codec implementation
-bytes = "1.10"
+bytes = "1.11"
 bitvec = "1.0"
 
 [dev-dependencies]
 # Test infrastructure for socket manipulation.
 socket2 = "0.5"
 # Enable extra tokio features.
-tokio = { version = "1.45", features = ["rt-multi-thread"] }
+tokio = { version = "1.50", features = ["rt-multi-thread"] }
