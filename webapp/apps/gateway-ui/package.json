@@ -19,9 +19,9 @@
   "dependencies": {
     "@angular/animations": "18.2.1",
     "@angular/cdk": "18.2.2",
-    "@angular/common": "18.2.1",
-    "@angular/compiler": "18.2.1",
-    "@angular/core": "18.2.1",
+    "@angular/common": "20.3.25",
+    "@angular/compiler": "20.3.25",
+    "@angular/core": "20.3.25",
     "@angular/forms": "18.2.1",
     "@angular/platform-browser": "18.2.1",
     "@angular/platform-browser-dynamic": "18.2.1",
@@ -42,8 +42,8 @@
     "prismjs": "1.29.0",
     "rxjs": "^7.8.1",
     "tslib": "2.6.1",
-    "ua-parser-js": "^2.0.4",
-    "uuid": "^9.0.1",
+    "ua-parser-js": "^2.0.10",
+    "uuid": "^14.0.0",
     "web-animations-js": "2.3.2",
     "zone.js": "0.14.10"
   },
@@ -63,7 +63,7 @@
     "karma-jasmine": "~5.1.0",
     "karma-jasmine-html-reporter": "~2.1.0",
     "typescript": "~5.5.4",
-    "undici": "^7.16.0",
+    "undici": "^7.24.0",
     "undici-types": "^6.21.0"
   },
   "optionalDependencies": {
